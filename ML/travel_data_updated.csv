@@ -1,0 +1,72 @@
+budget,type,season,activities,popularity,place
+low,temple,winter,no,most,Tiruvananthapuram
+low,temple,summer,no,average,Tiruvananthapuram
+medium,nature,winter,yes,most,Kashmir
+high,nature,winter,yes,most,Kashmir
+medium,nature,winter,yes,average,Darjeeling
+low,nature,winter,yes,average,Darjeeling
+low,nature,monsoon,no,least,Araku
+low,nature,winter,no,average,Araku
+low,nature,winter,yes,most,Ooty
+medium,nature,winter,yes,most,Ooty
+low,nature,winter,yes,average,Munnar
+medium,nature,winter,yes,average,Munnar
+medium,historical,winter,yes,most,Hyderabad
+high,historical,winter,yes,most,Hyderabad
+medium,historical,monsoon,no,most,Delhi
+high,historical,winter,no,most,Delhi
+high,city,winter,yes,most,Bangalore
+medium,city,winter,yes,most,Bangalore
+medium,historical,monsoon,no,average,Ajanta Caves
+low,historical,monsoon,no,average,Ajanta Caves
+medium,historical,monsoon,no,most,Agra
+high,historical,winter,no,most,Agra
+low,temple,winter,no,average,Madurai
+low,temple,summer,no,average,Madurai
+low,temple,winter,no,most,Tirupati
+medium,temple,winter,no,most,Tirupati
+medium,temple,monsoon,no,average,Konark
+low,temple,monsoon,no,average,Konark
+medium,temple,monsoon,no,average,Dwaraka
+high,temple,winter,no,average,Dwaraka
+low,beach,winter,yes,most,Goa
+medium,beach,winter,yes,most,Goa
+low,beach,monsoon,yes,least,Varkala
+low,beach,winter,yes,average,Varkala
+high,beach,summer,yes,most,Lakshadweep
+medium,beach,summer,yes,most,Lakshadweep
+low,beach,summer,yes,average,Pondicherry
+medium,beach,summer,yes,average,Pondicherry
+low,beach,summer,yes,least,Gokarna
+low,beach,winter,yes,average,Gokarna
+medium,historical,winter,yes,most,Ajanta Caves
+medium,beach,winter,yes,most,Alleppey
+low,temple,winter,yes,most,Amritsar
+medium,city,winter,yes,most,Chennai
+medium,nature,monsoon,yes,average,Cherrapunji
+medium,historical,winter,yes,average,Chittorgarh
+medium,nature,winter,yes,most,Coorg
+medium,nature,summer,yes,average,Dzukou Valley
+medium,historical,winter,yes,most,Ellora
+medium,historical,winter,yes,most,Hampi
+medium,historical,winter,yes,most,Jaipur
+high,historical,winter,yes,average,Jaipur Palace
+medium,desert,winter,yes,most,Jaisalmer
+medium,historical,winter,yes,average,Jodhpur
+medium,temple,summer,yes,most,Kedarnath
+low,city,winter,yes,average,Kolkata
+medium,beach,winter,yes,most,Kovalam
+medium,hillstation,winter,yes,most,Manali
+medium,historical,winter,yes,average,Mehrangarh
+high,city,winter,yes,most,Mumbai
+medium,historical,winter,yes,average,Mysore
+medium,hillstation,summer,yes,most,Nainital
+high,wildlife,winter,yes,most,Ranthambore
+medium,hillstation,winter,yes,most,Shimla
+high,adventure,summer,yes,average,Spiti Valley
+medium,wildlife,winter,yes,average,Sundarbans
+high,nature,summer,yes,average,Tawang
+low,historical,winter,yes,average,Thanjavur
+low,city,winter,yes,most,Thiruvananthapuram
+medium,nature,monsoon,yes,most,Valley Of Flowers
+low,temple,winter,yes,most,Varanasi

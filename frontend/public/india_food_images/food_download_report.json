@@ -1,0 +1,512 @@
+[
+  {
+    "place": "Agra",
+    "target": "Petha",
+    "downloaded": "Petha",
+    "status": "ok"
+  },
+  {
+    "place": "Agra",
+    "target": "Bedmi Puri",
+    "downloaded": "Bedmi Puri",
+    "status": "ok"
+  },
+  {
+    "place": "Ajanta Caves",
+    "target": "Naan Qalia",
+    "downloaded": "Naan Qalia",
+    "status": "ok"
+  },
+  {
+    "place": "Alleppey",
+    "target": "Karimeen Pollichathu",
+    "downloaded": "Karimeen Pollichathu",
+    "status": "ok"
+  },
+  {
+    "place": "Amritsar",
+    "target": "Amritsari Kulcha",
+    "downloaded": "Amritsari Kulcha",
+    "status": "ok"
+  },
+  {
+    "place": "Amritsar",
+    "target": "Makki di Roti with Sarson da Saag",
+    "downloaded": "Makki di Roti with Sarson da Saag",
+    "status": "ok"
+  },
+  {
+    "place": "Araku",
+    "target": "Bamboo Chicken",
+    "downloaded": "Bamboo Chicken",
+    "status": "ok"
+  },
+  {
+    "place": "Bangalore",
+    "target": "Bisi Bele Bath",
+    "downloaded": "Bisi Bele Bath",
+    "status": "ok"
+  },
+  {
+    "place": "Bangalore",
+    "target": "Neer Dosa",
+    "downloaded": "Neer Dosa",
+    "status": "ok"
+  },
+  {
+    "place": "Chennai",
+    "target": "Idli with Sambhar",
+    "downloaded": "Idli with Sambhar",
+    "status": "ok"
+  },
+  {
+    "place": "Chennai",
+    "target": "Chettinad Chicken",
+    "downloaded": "Chettinad Chicken",
+    "status": "ok"
+  },
+  {
+    "place": "Cherrapunji",
+    "target": "Jadoh",
+    "downloaded": "Jadoh",
+    "status": "ok"
+  },
+  {
+    "place": "Chittorgarh",
+    "target": "Laal Maas",
+    "downloaded": "Laal Maas",
+    "status": "ok"
+  },
+  {
+    "place": "Coorg",
+    "target": "Pandi Curry",
+    "downloaded": "Pandi Curry",
+    "status": "ok"
+  },
+  {
+    "place": "Coorg",
+    "target": "Kadambuttu",
+    "downloaded": "Akki Roti",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Darjeeling",
+    "target": "Authentic Momos",
+    "downloaded": "Authentic Momos",
+    "status": "ok"
+  },
+  {
+    "place": "Darjeeling",
+    "target": "Thukpa",
+    "downloaded": "Thukpa",
+    "status": "ok"
+  },
+  {
+    "place": "Delhi",
+    "target": "Chole Bhature",
+    "downloaded": "Chole Bhature",
+    "status": "ok"
+  },
+  {
+    "place": "Delhi",
+    "target": "Butter Chicken",
+    "downloaded": "Butter Chicken",
+    "status": "ok"
+  },
+  {
+    "place": "Dwaraka",
+    "target": "Traditional Gujarati Thali",
+    "downloaded": "Traditional Gujarati Thali",
+    "status": "ok"
+  },
+  {
+    "place": "Dwaraka",
+    "target": "Khaman Dhokla",
+    "downloaded": "Khaman Dhokla",
+    "status": "ok"
+  },
+  {
+    "place": "Dzukou Valley",
+    "target": "Smoked Pork with Bamboo Shoot",
+    "downloaded": "Smoked Pork with Bamboo Shoot",
+    "status": "ok"
+  },
+  {
+    "place": "Ellora",
+    "target": "Tahri",
+    "downloaded": "Tahri",
+    "status": "ok"
+  },
+  {
+    "place": "Goa",
+    "target": "Goan Fish Curry",
+    "downloaded": "Pork Vindaloo",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Goa",
+    "target": "Bebinca",
+    "downloaded": "Bebinca",
+    "status": "ok"
+  },
+  {
+    "place": "Gokarna",
+    "target": "Gadbad Ice Cream",
+    "downloaded": "Gadbad Ice Cream",
+    "status": "ok"
+  },
+  {
+    "place": "Gokarna",
+    "target": "Seafood Sukka",
+    "downloaded": "Neer Dosa",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Hampi",
+    "target": "Jolada Roti",
+    "downloaded": "Jolada Roti",
+    "status": "ok"
+  },
+  {
+    "place": "Hampi",
+    "target": "Yennegai",
+    "downloaded": "Yennegai",
+    "status": "ok"
+  },
+  {
+    "place": "Hyderabad",
+    "target": "Hyderabadi Biryani",
+    "downloaded": "Hyderabadi Biryani",
+    "status": "ok"
+  },
+  {
+    "place": "Hyderabad",
+    "target": "Haleem",
+    "downloaded": "Haleem",
+    "status": "ok"
+  },
+  {
+    "place": "Jaipur",
+    "target": "Dal Bati Churma",
+    "downloaded": "Dal Bati Churma",
+    "status": "ok"
+  },
+  {
+    "place": "Jaipur Palace",
+    "target": "Ghevar",
+    "downloaded": "Ghevar",
+    "status": "ok"
+  },
+  {
+    "place": "Jaisalmer",
+    "target": "Gatte ki Sabzi",
+    "downloaded": "Gatte ki Sabzi",
+    "status": "ok"
+  },
+  {
+    "place": "Jaisalmer",
+    "target": "Ker Sangri",
+    "downloaded": "Ker Sangri",
+    "status": "ok"
+  },
+  {
+    "place": "Jodhpur",
+    "target": "Mirchi Bada",
+    "downloaded": "Mirchi Bada",
+    "status": "ok"
+  },
+  {
+    "place": "Kashmir",
+    "target": "Rogan Josh",
+    "downloaded": "Rogan Josh",
+    "status": "ok"
+  },
+  {
+    "place": "Kashmir",
+    "target": "Kahwa",
+    "downloaded": "Kahwa",
+    "status": "ok"
+  },
+  {
+    "place": "Kedarnath",
+    "target": "Aloo ke Gutke",
+    "downloaded": "Aloo ke Gutke",
+    "status": "ok"
+  },
+  {
+    "place": "Kedarnath",
+    "target": "Mandua ki Roti",
+    "downloaded": "Mandua ki Roti",
+    "status": "ok"
+  },
+  {
+    "place": "Kolkata",
+    "target": "Roshogolla",
+    "downloaded": "Roshogolla",
+    "status": "ok"
+  },
+  {
+    "place": "Kolkata",
+    "target": "Macher Jhol",
+    "downloaded": "Macher Jhol",
+    "status": "ok"
+  },
+  {
+    "place": "Konark",
+    "target": "Dalma",
+    "downloaded": "Dalma",
+    "status": "ok"
+  },
+  {
+    "place": "Konark",
+    "target": "Chhena Poda",
+    "downloaded": "Chhena Poda",
+    "status": "ok"
+  },
+  {
+    "place": "Kovalam",
+    "target": "Kerala Prawn Curry",
+    "downloaded": "Kerala Prawn Curry",
+    "status": "ok"
+  },
+  {
+    "place": "Lakshadweep",
+    "target": "Mas Min Lesu",
+    "downloaded": "Kilanji",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Lakshadweep",
+    "target": "Tuna Curry",
+    "downloaded": "Tuna Curry",
+    "status": "ok"
+  },
+  {
+    "place": "Madurai",
+    "target": "Jigarthanda",
+    "downloaded": "Jigarthanda",
+    "status": "ok"
+  },
+  {
+    "place": "Madurai",
+    "target": "Kari Dosa",
+    "downloaded": "Kari Dosa",
+    "status": "ok"
+  },
+  {
+    "place": "Manali",
+    "target": "Sidu",
+    "downloaded": "Sidu",
+    "status": "ok"
+  },
+  {
+    "place": "Manali",
+    "target": "River Trout Fish",
+    "downloaded": "River Trout Fish",
+    "status": "ok"
+  },
+  {
+    "place": "Mehrangarh",
+    "target": "Makhaniya Lassi",
+    "downloaded": "Makhaniya Lassi",
+    "status": "ok"
+  },
+  {
+    "place": "Mumbai",
+    "target": "Vada Pav",
+    "downloaded": "Vada Pav",
+    "status": "ok"
+  },
+  {
+    "place": "Mumbai",
+    "target": "Pav Bhaji",
+    "downloaded": "Pav Bhaji",
+    "status": "ok"
+  },
+  {
+    "place": "Munnar",
+    "target": "Kerala Beef Roast with Malabar Parotta",
+    "downloaded": "Kerala Beef Roast with Malabar Parotta",
+    "status": "ok"
+  },
+  {
+    "place": "Mysore",
+    "target": "Mysore Pak",
+    "downloaded": "Mysore Pak",
+    "status": "ok"
+  },
+  {
+    "place": "Mysore",
+    "target": "Mylari Dosa",
+    "downloaded": "Mylari Dosa",
+    "status": "ok"
+  },
+  {
+    "place": "Nainital",
+    "target": "Bhatt ki Churkani",
+    "downloaded": "Bhatt ki Churkani",
+    "status": "ok"
+  },
+  {
+    "place": "Nainital",
+    "target": "Bal Mithai",
+    "downloaded": "Bal Mithai",
+    "status": "ok"
+  },
+  {
+    "place": "Ooty",
+    "target": "Homemade Chocolates",
+    "downloaded": "Homemade Chocolates",
+    "status": "ok"
+  },
+  {
+    "place": "Ooty",
+    "target": "Varkey",
+    "downloaded": "Varkey",
+    "status": "ok"
+  },
+  {
+    "place": "Pondicherry",
+    "target": "French Pastries",
+    "downloaded": "French Pastries",
+    "status": "ok"
+  },
+  {
+    "place": "Pondicherry",
+    "target": "Poulet Rôti",
+    "downloaded": "Poulet Rôti",
+    "status": "ok"
+  },
+  {
+    "place": "Ranthambore",
+    "target": "Bajre ki Roti",
+    "downloaded": "Bajre ki Roti",
+    "status": "ok"
+  },
+  {
+    "place": "Ranthambore",
+    "target": "Kachori",
+    "downloaded": "Kachori",
+    "status": "ok"
+  },
+  {
+    "place": "Shimla",
+    "target": "Madra",
+    "downloaded": "Madra",
+    "status": "ok"
+  },
+  {
+    "place": "Shimla",
+    "target": "Himachali Dhaam",
+    "downloaded": "Babru",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Spiti Valley",
+    "target": "Tingmo",
+    "downloaded": "Tingmo",
+    "status": "ok"
+  },
+  {
+    "place": "Spiti Valley",
+    "target": "Butter Tea",
+    "downloaded": "Butter Tea",
+    "status": "ok"
+  },
+  {
+    "place": "Sundarbans",
+    "target": "Mud Crab Curry",
+    "downloaded": "Mud Crab Curry",
+    "status": "ok"
+  },
+  {
+    "place": "Sundarbans",
+    "target": "Ilish Bhapa",
+    "downloaded": "Ilish Bhapa",
+    "status": "ok"
+  },
+  {
+    "place": "Tawang",
+    "target": "Zan",
+    "downloaded": "Zan",
+    "status": "ok"
+  },
+  {
+    "place": "Tawang",
+    "target": "Gyapa Khazi",
+    "downloaded": "Thukpa",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Thanjavur",
+    "target": "Ashoka Halwa",
+    "downloaded": "Ashoka Halwa",
+    "status": "ok"
+  },
+  {
+    "place": "Thanjavur",
+    "target": "Thavala Adai",
+    "downloaded": "Filter Coffee",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Thiruvananthapuram",
+    "target": "Trivandrum Chicken Fry",
+    "downloaded": "Trivandrum Chicken Fry",
+    "status": "ok"
+  },
+  {
+    "place": "Thiruvananthapuram",
+    "target": "Pazham Pori",
+    "downloaded": "Pazham Pori",
+    "status": "ok"
+  },
+  {
+    "place": "Tirupati",
+    "target": "Tirupati Laddoo",
+    "downloaded": "Tirupati Laddoo",
+    "status": "ok"
+  },
+  {
+    "place": "Tirupati",
+    "target": "Pulihora",
+    "downloaded": "Pulihora",
+    "status": "ok"
+  },
+  {
+    "place": "Valley of Flowers",
+    "target": "Chainsoo",
+    "downloaded": "Chainsoo",
+    "status": "ok"
+  },
+  {
+    "place": "Valley of Flowers",
+    "target": "Kafuli",
+    "downloaded": "Kafuli",
+    "status": "ok"
+  },
+  {
+    "place": "Varanasi",
+    "target": "Malaiyyo",
+    "downloaded": "Kachori Sabzi",
+    "status": "ok (via backup)"
+  },
+  {
+    "place": "Varanasi",
+    "target": "Banarasi Paan",
+    "downloaded": "Banarasi Paan",
+    "status": "ok"
+  },
+  {
+    "place": "Varkala",
+    "target": "Kerala Sadhya",
+    "downloaded": "Kerala Sadhya",
+    "status": "ok"
+  },
+  {
+    "place": "Varkala",
+    "target": "Fresh Catch Seafood",
+    "downloaded": "Fresh Catch Seafood",
+    "status": "ok"
+  }
+]
